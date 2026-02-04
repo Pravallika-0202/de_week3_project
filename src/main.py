@@ -1,0 +1,6 @@
+import pandas as pd
+import requests
+
+print("Environment ready")
+print("Pandas version:", pd.__version__)
+print("Requests version:", requests.__version__)
